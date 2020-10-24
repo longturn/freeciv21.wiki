@@ -1,0 +1,1 @@
+Welcome to the freeciv21 wiki! It's still very, very incomplete, sorry :(
