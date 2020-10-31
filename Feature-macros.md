@@ -10,8 +10,6 @@ This is I think the complete list of all Freeciv feature macros used thorough th
 #ifdef FREECIV_HAVE_LIBINTL_H
 #ifdef FREECIV_HAVE_LIBLZMA
 #ifdef FREECIV_HAVE_LIBREADLINE
-#ifdef FREECIV_HAVE_SYS_TIME_H
-#ifdef FREECIV_HAVE_SYS_TYPES_H
 #ifdef FREECIV_HAVE_THREAD_COND
 #ifdef FREECIV_HAVE_TINYCTHR
 #ifdef HAVE_BZLIB_H
@@ -27,16 +25,12 @@ This is I think the complete list of all Freeciv feature macros used thorough th
 #ifdef HAVE_ICONV
 #ifdef HAVE_LANGINFO_CODESET
 #ifdef HAVE_LIBCHARSET
-#ifdef HAVE_LIBGEN_H
 #ifdef HAVE_LZMA_H
 #ifdef HAVE_MAPIMG_MAGICKWAND
 #ifdef HAVE_PWD_H
 #ifdef HAVE_STRCASESTR
 #ifdef HAVE_STRING_H
 #ifdef HAVE_STRINGS_H
-#ifdef HAVE_SYS_TIME_H
-#ifdef HAVE_SYS_UTSNAME_H
-#ifdef HAVE_UNISTD_H
 #if defined(ENABLE_NLS) && defined(HAVE__STRICOLL)
 #if defined(FREECIV_DEBUG) && defined(HAVE_BACKTRACE)                       \
 #if defined(FREECIV_HAVE_LIBBZ2) || defined(FREECIV_HAVE_LIBLZMA)
