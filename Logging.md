@@ -1,0 +1,13 @@
+Freeciv21 has built-in support for printing debugging information at runtime. This is very valuable for developers who want to check their code or system administrator to monitor their servers. Five levels are available:
+
+* `fatal` reports errors that cause the application to exit immediately.
+* `critical` is for recoverable errors caused by a problem in the code or an input file.
+* `warning` corresponds to a couple of errors that may affect the game state. The players are also notified using in-game messages.
+* `info` is used for generic messages aimed at the user.
+* `debug` messages are typically not shown, but might provide additional hints when there is a problem.
+
+The minimum level for which messages are printed can be set by passing the `-d <level>` argument to Freeciv21. The default is `info`.
+
+Freeciv21 uses Qt for its messages, so the many Qt configuration options can be used. See [the Qt documentation](https://doc.qt.io/qt-5/debug.html) for details. System administrators may want to set `QT_LOGGING_TO_CONSOLE` to `0` to force use of the system logging facilities.
+
+When Freeciv21 is built in `Debug` mode, many messages are added to its `debug` output and it becomes very, very verbose. This is not the case for other build types, for example `Release` and `RelWithDebInfo`. If Freeciv21 will try and print a detailed stack trace on `fatal` and `critical` errors, but this is limited by the availability of debugging symbols.
