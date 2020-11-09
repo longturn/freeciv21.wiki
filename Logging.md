@@ -10,4 +10,4 @@ The minimum level for which messages are printed can be set by passing the `-d <
 
 Freeciv21 uses Qt for its messages, so the many Qt configuration options can be used. See [the Qt documentation](https://doc.qt.io/qt-5/debug.html) for details. System administrators may want to set `QT_LOGGING_TO_CONSOLE` to `0` to force use of the system logging facilities.
 
-When Freeciv21 is built in `Debug` mode, many messages are added to its `debug` output and it becomes very, very verbose. This is not the case for other build types, for example `Release` and `RelWithDebInfo`. If Freeciv21 will try and print a detailed stack trace on `fatal` and `critical` errors, but this is limited by the availability of debugging symbols.
+When Freeciv21 is built in `Debug` mode, many messages are added to its `debug` output and it becomes very, very verbose. This is not the case for other build types, for example `Release` and `RelWithDebInfo`. Freeciv21 will try and print a detailed stack trace on `fatal` and `critical` errors, but this is limited by the availability of debugging symbols.
