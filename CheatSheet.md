@@ -1,0 +1,22 @@
+## Commands you might find useful:
+ #### simple client and server compilation with Ninja
+ * `cmake . -B build -G Ninja -DFREECIV_ENABLE_TOOLS=NO -DFREECIV_ENABLE_SERVER=NO -DCMAKE_BUILD_TYPE=Release -DFREECIV_ENABLE_NLS=NO`
+ #### complex way of adding compiler path 
+ * `/usr/bin/cmake --no-warn-unused-cli -DCMAKE_EXPORT_COMPILE_COMMANDS:BOOL=TRUE -DCMAKE_BUILD_TYPE:STRING=Debug -DCMAKE_C_COMPILER:FILEPATH=/usr/lib/llvm/10/bin/clang -DCMAKE_CXX_COMPILER:FILEPATH=/usr/lib/llvm/10/bin/clang++ -B build -G Ninja`
+ #### clazy checks with make instead ninja, full list of checks is here: https://github.com/KDE/clazy
+ * `export CLAZY_CHECKS="level0,detaching-temporary" # Enables all from level0 and also detaching-temporary`
+ * `cmake .. -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clazy -DCMAKE_CXX_FLAGS="-std=c++11 -O0 -ggdb -pipe`
+ #### if you want to build racer add those flags:
+ * `-DCMAKE_BUILD_TYPE=Release -DCMAKE_C_FLAGS="-mtune=native -O2 -pipe" -DCMAKE_CXX_FLAGS="-mtune=native -O2 -pipe  -fgraphite -flto=8 -fuse-linker-plugin -fno-fat-lto-objects -fgraphite-identity -floop-interchange -floop-strip-mine -floop-block -std=gnu++98 -fno-delete-null-pointer-checks" -DCMAKE_EXE_LINKER_FLAGS="-Wl,-O1 -Wl,--as-needed -Wl,-z,now -Wl,-z,relro"`
+ #### build with custom Qt version
+ * `export CMAKE_PREFIX_PATH=/home/you/git/qt/6.0.0/gcc_64`
+ #### use address sanitizer
+ * `-DCMAKE_CXX_FLAGS="-O0 -ggdb -fsanitize=address -fno-omit-frame-pointer" -DCMAKE_EXE_LINKER_FLAGS="-fsanitize=address"`
+ #### other sanitizers you might find useful, you can use few at once
+ * `-DCMAKE_CXX_FLAGS="-fstack-protector-all" -DCMAKE_EXE_LINKER_FLAGS="-fstack-protector-all"`
+ * `-DCMAKE_CXX_FLAGS="-fsanitize=undefined" -DCMAKE_EXE_LINKER_FLAGS="-fsanitize=undefined"`
+ * `-DCMAKE_CXX_FLAGS="-fsanitize=alignment" -DCMAKE_EXE_LINKER_FLAGS="-fsanitize=alignment"`
+ * `-DCMAKE_CXX_FLAGS="-fsanitize=thread" -DCMAKE_EXE_LINKER_FLAGS="-fsanitize=thread"`
+ #### it nice if you rebase your commits before sending, eg like that:
+ * `git fetch origin; git rebase origin/master`
+ 
