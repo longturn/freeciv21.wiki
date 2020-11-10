@@ -6,7 +6,7 @@
  #### clazy checks with make instead ninja, full list of checks is here: https://github.com/KDE/clazy
  * `export CLAZY_CHECKS="level0,detaching-temporary" # Enables all from level0 and also detaching-temporary`
  * `cmake .. -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clazy -DCMAKE_CXX_FLAGS="-std=c++11 -O0 -ggdb -pipe`
- #### if you want to build racer add those flags:
+ #### if you want to build with LTO:
  * `-DCMAKE_BUILD_TYPE=Release -DCMAKE_C_FLAGS="-mtune=native -O2 -pipe" -DCMAKE_CXX_FLAGS="-mtune=native -O2 -pipe  -fgraphite -flto=8 -fuse-linker-plugin -fno-fat-lto-objects -fgraphite-identity -floop-interchange -floop-strip-mine -floop-block -fno-delete-null-pointer-checks" -DCMAKE_EXE_LINKER_FLAGS="-Wl,-O1 -Wl,--as-needed -Wl,-z,now -Wl,-z,relro"`
  #### build with custom Qt version
  * `export CMAKE_PREFIX_PATH=/home/you/git/qt/6.0.0/gcc_64`
