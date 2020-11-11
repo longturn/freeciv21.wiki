@@ -17,7 +17,7 @@
  * `-DCMAKE_CXX_FLAGS="-fsanitize=undefined" -DCMAKE_EXE_LINKER_FLAGS="-fsanitize=undefined"`
  * `-DCMAKE_CXX_FLAGS="-fsanitize=alignment" -DCMAKE_EXE_LINKER_FLAGS="-fsanitize=alignment"`
  * `-DCMAKE_CXX_FLAGS="-fsanitize=thread" -DCMAKE_EXE_LINKER_FLAGS="-fsanitize=thread"`
- #### it nice if you rebase your commits before sending, eg like that:
+ #### it's nice if you rebase your commits before sending, eg like that:
  * `git fetch origin; git rebase origin/master`
  #### Format convention
 
