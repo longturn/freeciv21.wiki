@@ -3,6 +3,8 @@
  * `cmake . -B build -G Ninja -DFREECIV_ENABLE_TOOLS=NO -DFREECIV_ENABLE_SERVER=YES -DCMAKE_BUILD_TYPE=Release -DFREECIV_ENABLE_NLS=NO`
  #### complex way of adding compiler path 
  * `/usr/bin/cmake --no-warn-unused-cli -DCMAKE_EXPORT_COMPILE_COMMANDS:BOOL=TRUE -DCMAKE_BUILD_TYPE:STRING=Debug -DCMAKE_C_COMPILER:FILEPATH=/usr/lib/llvm/10/bin/clang -DCMAKE_CXX_COMPILER:FILEPATH=/usr/lib/llvm/10/bin/clang++ -B build -G Ninja`
+ #### build with ccache
+ * `cmake .. -DCMAKE_CXX_COMPILER_LAUNCHER=ccache -DCMAKE_C_COMPILER_LAUNCHER=ccache -DFREECIV_ENABLE_TOOLS=NO -DFREECIV_ENABLE_SERVER=YES -DCMAKE_BUILD_TYPE=Debug -DFREECIV_ENABLE_NLS=NO`
  #### clazy checks with make instead ninja, full list of checks is here: https://github.com/KDE/clazy
  * `export CLAZY_CHECKS="level0,detaching-temporary" # Enables all from level0 and also detaching-temporary`
  * `cmake .. -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clazy -DCMAKE_CXX_FLAGS="-std=c++11 -O0 -ggdb -pipe`
