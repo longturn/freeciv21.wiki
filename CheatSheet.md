@@ -21,6 +21,8 @@
  * `-DCMAKE_CXX_FLAGS="-fsanitize=thread" -DCMAKE_EXE_LINKER_FLAGS="-fsanitize=thread"`
  #### it's nice if you rebase your commits before sending, eg like that:
  * `git fetch origin; git rebase origin/master`
+ #### dont print stack traces
+ * `export QT_LOGGING_RULES="freeciv.stacktrace*=false"`
  #### Format convention
 
 Here's a command that will run `clang-format` on all changed files:
