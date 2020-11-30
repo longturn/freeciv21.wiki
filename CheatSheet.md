@@ -23,6 +23,8 @@
  * `git fetch origin; git rebase origin/master`
  #### dont print stack traces
  * `export QT_LOGGING_RULES="freeciv.stacktrace*=false"`
+ #### add mingw triplet to build under windows
+ * `-DCMAKE_PREFIX_PATH=***\vcpkg\installed\x86-mingw-static`
  #### Format convention
 
 Here's a command that will run `clang-format` on all changed files:
