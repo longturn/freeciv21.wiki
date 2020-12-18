@@ -9,8 +9,9 @@
  * `export CLAZY_CHECKS="level0,detaching-temporary" # Enables all from level0 and also detaching-temporary`
  * `cmake .. -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clazy -DCMAKE_CXX_FLAGS="-std=c++11 -O0 -ggdb -pipe`
  #### enable clazy fixits
+ * `export CLAZY_EXPORT_FIXES`
  * `cmake .. -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clazy -DCMAKE_CXX_FLAGS="-Xclang -plugin-arg-clazy -Xclang export-fixes"`
- * clang-apply-replacements
+ * `clang-apply-replacements`
  #### if you want to build with LTO:
  * `-DCMAKE_BUILD_TYPE=Release -DCMAKE_C_FLAGS="-mtune=native -O2 -pipe" -DCMAKE_CXX_FLAGS="-mtune=native -O2 -pipe  -fgraphite -flto=8 -fuse-linker-plugin -fno-fat-lto-objects -fgraphite-identity -floop-interchange -floop-strip-mine -floop-block -fno-delete-null-pointer-checks" -DCMAKE_EXE_LINKER_FLAGS="-Wl,-O1 -Wl,--as-needed -Wl,-z,now -Wl,-z,relro"`
  #### build with custom Qt version
