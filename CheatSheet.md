@@ -37,3 +37,5 @@ Here's a command that will run `clang-format` on all changed files:
 ```
 find \( -name *.cpp -or -name *.h \) -not -exec git diff --exit-code --quiet '{}' \; -print -exec clang-format -i '{}' \;
 ```
+ #### If you dont modify source code you can add to a commit message
+ * `[skip travis]` 
