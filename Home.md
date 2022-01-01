@@ -1,3 +1,3 @@
 Welcome to the Freeciv21 wiki pages.
 
-The community behind the Freeciv21 project use this wiki as something of a note or scratch pad. Some existing pages have been converted to our documentation area (https://longturn.readthedocs.io/en/latest/index.html) and will note the same. Any other page you see in this wiki should be considered a person's notes. Please refer to the documentation for official documents for Freeciv21. Enjoy!
+The community behind the Freeciv21 project uses this wiki as something of a note or scratch pad. Some existing pages have been converted to our documentation area (https://longturn.readthedocs.io/en/latest/index.html) and will note the same. Any other page you see in this wiki should be considered a person's notes. Please refer to the documentation for official documents for Freeciv21. Enjoy!
