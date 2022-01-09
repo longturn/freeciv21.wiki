@@ -1,5 +1,9 @@
 This page describes a few projects that the devs would like to do. There's no warranty regarding actual implementation, but contributions towards these goals are more than welcome.
 
+# :world_map: Flexible tilesets
+
+The format in which tilesets are written was apparently designed along with the tilesets themselves, resulting in very cumbersome behaviors and terrible implementation. Based on the experience gained in the Vectron Project and the related feature requests, a generic format should be developed that would use unified semantics between all layers and allow for complicated combinations. The first step will be to extract a set of concepts that can be used to select tiles, generalizing the existing matching logic for terrains and extras. They would then be "tested" by using them to rephrase the existing code. The complete generalization will likely follow naturally.
+
 # :zap: More flexible network protocol
 
 Communication between the client and the server uses a tightly packed binary protocol designed to limit data usage as much as possible. This was a requirement when Freeciv was initially written but, today, the widespread availability of fast Internet connections renders it obsolete. The nature of the protocol also makes it difficult to expand: other than for minimal changes, a new version of both the client and server is often required. In addition, using the protocol with reverse proxies requires an external program.
