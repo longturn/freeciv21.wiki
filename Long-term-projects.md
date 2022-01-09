@@ -1,0 +1,7 @@
+This page describes a few projects that the devs would like to do. There's no warranty regarding actual implementation, but contributions towards these goals are more than welcome.
+
+# :zap: More flexible network protocol
+
+Communication between the client and the server uses a tightly packed binary protocol designed to limit data usage as much as possible. This was a requirement when Freeciv was initially written but, today, the widespread availability of fast Internet connections renders it obsolete. The nature of the protocol also makes it difficult to expand: other than for minimal changes, a new version of both the client and server is often required. In addition, using the protocol with reverse proxies requires an external program.
+
+The envisioned network protocol would be based on Web standards: WebSocket would be used to exchange messages consisting of JSON documents. Depending on the libraries used (likely Qt WebSocket), transparent WS compression or per-message compression would be used to keep bandwidth usage under control. JSON should provide much greater flexibility than the current binary packets, making additions trivial as long as they can be ignored on the receiving end and waiving many current hard-coded limits.
