@@ -21,3 +21,6 @@ The envisioned network protocol would be based on Web standards: WebSocket would
 #### Research
 
 * **[RapidJSON](https://rapidjson.org/)**, a C++ JSON library
+* **[FlatBuffers](https://google.github.io/flatbuffers/)**, a multilanguage forward-compatible binary serialization library
+
+Reproducing the delta protocol appears to be a difficult part.
