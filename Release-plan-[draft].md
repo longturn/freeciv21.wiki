@@ -1,3 +1,5 @@
+See also: [Continuous Delivery](https://github.com/longturn/freeciv21/wiki/Continuous-Delivery)
+
 ## Historical notes
 
 The first releases of Freeciv21 were ad-hoc to fix important bugs or just when we felt like. This worked well for a while, until a game was no longer being played and the flow of new bug reports winded down. Then we switched to goal-based releases: we started selecting issues and published a release once most of them were closed. This worked quite well for the first release because we picked mostly bug fixes. For the second goal-based release, we included features into the mix and it took a long time to get it out. This is happening again for beta2.
