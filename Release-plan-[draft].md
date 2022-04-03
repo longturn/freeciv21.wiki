@@ -1,4 +1,4 @@
-See also: [Continuous Delivery](https://github.com/longturn/freeciv21/wiki/Continuous-Delivery)
+See also: [Continuous Delivery](https://github.com/longturn/freeciv21/wiki/Continuous-Delivery-%5Bdraft%5D)
 
 ## Historical notes
 
