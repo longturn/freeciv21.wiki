@@ -14,7 +14,7 @@ A key principle of scrum is the dual recognition that customers will change the 
 In our case, each release R-1, R-2, R-3 would act as a sprint. Not with a particular time constraint but with respect to the process. 
 
 # Kanban Process 
-The Kanban board is located at [Release](https://github.com/longturn/freeciv21/projects/3). The board would have 6 sections. To-do, Design, Code Draft, Testing, Focus Group, Release. As with the principles of Kanban, each section has an upper limit and is prioritized for the release. This helps us keep track of the backlogs more clearly. The Kanban board also logs the time when the issue is moved across sections to keep track of the time spent in particular sections. This helps tweak the pipeline in the next iterations. The process involved within each section is described below.
+The Kanban board is located at [Release](https://github.com/longturn/freeciv21/projects/3). The board would have 7 sections. To-do, Design, Code Draft, Testing, Merge, Focus Group, Release. As with the principles of Kanban, each section has an upper limit and is prioritized for the release. This helps us keep track of the backlogs more clearly. The Kanban board also logs the time when the issue is moved across sections to keep track of the time spent in particular sections. This helps tweak the pipeline in the next iterations. The process involved within each section is described below.
 
 ## Todo
 The todo board is populated with issues which go into the next release, next to next release and so on. (Say, we look ahead to 3 releases for now. R-1, R-2, R-3. These would be tagged in the corresponding issues/pull requests. Developer feedback is used to keep each release possible within a timeframe (say 2 weeks). Following the Agile philosophy, each issue needs to be small and incremental so that we get immediate feedback from the pipeline. 
@@ -24,6 +24,9 @@ These are issues, where if needed, design of the solution is discussed. Wirefram
 Pull requests are submitted for a particular issue. If they are at an draft stage feedback is provided by the team to the contributors. If it is a direct pull request, it is recommended that the contributors keep the drafts small so that the team agrees on the direction the solution is taking before working further. 
 ## Testing
 Once a draft is ready for testing, we test the code for expected behavior and the testing pipeline ensures that the code is ready for release. This involves autogames, games with ASAN enabled, some tests with save states etc. 
+## Merging
+This step involves integrating the pull-request into master. This step spots flaws/conflicts across multiple PRs and takes time to solve these issues/creates further issues for next releases depending on the priority. Once the PRs has been integrated into master and tested by developers, the master is sent to the focus group as a potential candidate for release. 
+
 ## Focus Group
 We would have a sample group of users, who would test the code at this stage. This doesnt need to happen at every issue, a bunch of commits put together for a release, are tested by the focus group, who give general opinions about the direction of the project, additional feature requests which go as issues for further releases. They also vote on the priority of things which need be focused by the developers. The main task of the focus group is to approve that the client is in a "releasable" state. 
 ## Release
