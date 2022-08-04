@@ -1,10 +1,28 @@
-See also: [Continuous Delivery](https://github.com/longturn/freeciv21/wiki/Continuous-Delivery-%5Bdraft%5D)
+See also: [Continuous Delivery](https://github.com/longturn/freeciv21/wiki/Continuous-Delivery-%5Bdraft%5D); [Kanban Agile](https://github.com/longturn/freeciv21/wiki/Agile-like-kanban-approach-to-deployment-%5BDraft%5D)
 
-## Historical notes
+## Historical Notes
 
-The first releases of Freeciv21 were ad-hoc to fix important bugs or just when we felt like. This worked well for a while, until a game was no longer being played and the flow of new bug reports winded down. Then we switched to goal-based releases: we started selecting issues and published a release once most of them were closed. This worked quite well for the first release because we picked mostly bug fixes. For the second goal-based release, we included features into the mix and it took a long time to get it out. This is happening again for beta2.
+The first releases of Freeciv21 were very ad-hoc and not well defined. They were mostly to fix important bugs or just when we felt like working on something. This worked well for a while, until a game was no longer being played and the flow of new bug reports winded down. Then we switched to goal-based releases (using the milestone feature of Github). We started selecting issues and published a release once all of them (or at least a vast majority) were closed. This worked quite well for the first release because we picked mostly bug fixes. For the second goal-based release, we included features into the mix and it took a long time to get it out. This is happening again for the beta2 release.
 
-## Proposal
+## Release Cycle
+
+The Freeciv21 development community is going with a hybrid approach to releases. The rationale is now that we have more than one developer and a much more active community, we need to release updates more often. As of this writing, we are currently working on the Beta.4 milestone and Beta.3 has been released.
+
+### Step 1 - Define the Next Major Goal
+
+At this step the team determines what the next milestone (goal) will entail. Github issues are associated with the milestone and the milestone is given a version number. More than one future milestone can be classified to show a bit of a future road map, however that is not required. It is recommended that as a current milestone gets close to 90% complete, the next (future) one is drafted and discussed among the team.
+
+### Step 2 - Work Towards the Goal with Weekly Point Releases
+
+At this step we release every 7 days. Here is how that works.
+
+For sake of example. Assume the current released version is 3.0-beta.3 and the next milestone is 3.0-beta.4. The Beta.4 milestone has 50 or so issues associated with it and one week has passed since the milestone was established and completed. Around 50 or so commits have been made to the master branch since the release of Beta.3.
+
+The Release Manager drafts a point release using the releases feature of github (the same one we use for all the other releases). He/She captures all the pull requests that have gone into master as normal and gives the tag a point release version one up from the prior one.
+
+Using our example, this means that the next point release is 3.0-beta.3.1 and every week after is 3.2, 3.3, 3.4 and so on until all the issues tagged to the Beta.4 milestone are complete and is released as a full release based on the goal set.
+
+## Notes
 
 I think we need to distinguish between features and bugs in the planning. Features can easily be much larger than initially planned and delay a release significantly. Bugs, on the other hand, tend to take less time. We should also be careful that while new features often introduce new bugs, the reverse is usually not true. Thus I think we need some kind of feature freeze.
 
