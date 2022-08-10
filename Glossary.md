@@ -1,3 +1,7 @@
+# Empire
+
+* The place where you set the levels of *science*, *gold*, and *luxury* is called the **budget**
+
 # Cities
 
 * People in a city are called **citizens**
