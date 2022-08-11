@@ -1,6 +1,7 @@
 # Empire
 
 * The place where you set the levels of *science*, *gold*, and *luxury* is called the **budget** -- see Issue #1242
+* The **spaceship** is spelled in one word
 
 # Cities
 
