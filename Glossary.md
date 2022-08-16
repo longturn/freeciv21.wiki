@@ -1,7 +1,7 @@
 # Empire
 
 * The place where you set the levels of *science*, *gold*, and *luxury* is called the **budget**. -- see Issue #1242
-* The output of Tax is **gold*, Science is **bulbs* and Lux is **luxury goods** from the national budget.
+* The output of Tax is **gold**, Science is **bulbs** and Lux is **luxury goods** from the national budget.
 * The **spaceship** is spelled in one word.
 * Scientists **discover** new technologies and do not "achieve" them.
 
