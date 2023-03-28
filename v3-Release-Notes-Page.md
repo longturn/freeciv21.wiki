@@ -115,7 +115,7 @@ We slowed down releases during this period as we had to work on a lot of CI/CD f
 
 Important Changes:
 * Lots of polish and other fixes to bring a final round a stability to the game. No crazy crashes!
-* More SVG icons to add more polish to the game
+* More SVG icons to add more polish to the game.
 * As mentioned, many CI/CD changes to support two managed branches with documentation updates.
 * Removed all themes except for NightStalker (dark) and Classic (light). Standardized across all platforms for enhanced look and feel.
 
