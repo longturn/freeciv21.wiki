@@ -26,7 +26,7 @@ The first year was simply removing old/dead client code and moving away from `au
 Right after the project's first birthday, in June 2021, we finally had a stable build system and published [v3.0-alpha.1](https://github.com/longturn/freeciv21/releases/tag/v3.0-alpha.1)
 
 Important Changes:
-* Update the license to GPL v3+
+* Update the license to GPL v3+.
 * The code is now compiled as C++ using CMake.
 * Qt is used internally in the server and shared code, with KArchive for compression.
 * The [FCDB](https://longturn.readthedocs.io/en/latest/Coding/fcdb.html) component is enabled by default: compiling your own server is no longer needed for advanced authentication.
@@ -37,7 +37,7 @@ Important Changes:
 A month later in July 2021 we put out [v3.0-alpha.2](https://github.com/longturn/freeciv21/releases/tag/v3.0-alpha.2) and [v3.0-alpha.3](https://github.com/longturn/freeciv21/releases/tag/v3.0-alpha.3)
 
 Important Changes:
-* The legacy Freeciv WYSIWYG patch of Longturn has been integrated. What you see in the city dialog should match exactly what you get in the next turn, no matter what happens during turn change (except for a few corner cases). This feature was not included in the mainline Freeciv clients, so adding it here was a big deal and leveled the playing field for players not able to "roll their own" client.
+* The legacy Freeciv WYSIWYG patch of Longturn has been integrated. What you see in the [city dialog](https://longturn.readthedocs.io/en/stable/Manuals/client-manual.html#city-dialog) should match exactly what you get in the next turn, no matter what happens during turn change (except for a few corner cases). This feature was not included in the mainline Freeciv clients, so adding it here was a big deal and leveled the playing field for players not able to "roll their own" client.
 * Lua 5.3 was required as a dependency.
 * As one would expect from an alpha release, a collection of nasty bugs also got fixed.
 
