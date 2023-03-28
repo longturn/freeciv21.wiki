@@ -26,9 +26,10 @@ The first year was simply removing old/dead client code and moving away from `au
 Right after the project's first birthday, in June 2021, we finally had a stable build system and published [v3.0-alpha.1](https://github.com/longturn/freeciv21/releases/tag/v3.0-alpha.1)
 
 Important Changes:
+* Update the license to GPL v3+
 * The code is now compiled as C++ using CMake.
 * Qt is used internally in the server and shared code, with KArchive for compression.
-* The [FCBD](https://longturn.readthedocs.io/en/latest/Coding/fcdb.html) component is enabled by default: compiling your own server is no longer needed for advanced authentication.
+* The [FCDB](https://longturn.readthedocs.io/en/latest/Coding/fcdb.html) component is enabled by default: compiling your own server is no longer needed for advanced authentication.
 * A Windows installer package is available.
 
 ## Alpha.2 and Alpha.3
@@ -115,7 +116,8 @@ We slowed down releases during this period as we had to work on a lot of CI/CD f
 Important Changes:
 * Lots of polish and other fixes to bring a final round a stability to the game. No crazy crashes!
 * More SVG icons to add more polish to the game
-* As mentioned, many of CI/CD changes to support two managed branches with documentation updates.
+* As mentioned, many CI/CD changes to support two managed branches with documentation updates.
+* Removed all themes except for NightStalker (dark) and Classic (light). Standardized across all platforms for enhanced look and feel.
 
 </details>
 
