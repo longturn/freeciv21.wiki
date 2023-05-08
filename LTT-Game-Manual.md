@@ -1,3 +1,7 @@
+# LTT Strategy Guide
+
+(the page title is called a manual, but the google doc and content below is really more about a strategy guide)
+
 As part of working on https://github.com/longturn/freeciv21/issues/487, I combined insight from a few games and created this google doc: https://docs.google.com/document/d/1nFgztVP7d1sYXYLJ343wcOcOYMI0CvNY9pBkgSmBqJQ
 
 With LT78, panch93 has started a tips and tricks sub-channel and started posting content. Capturing here to see how it can be incorporated into the google doc and eventually to RTD
