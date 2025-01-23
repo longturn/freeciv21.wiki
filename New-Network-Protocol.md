@@ -4,7 +4,7 @@ This wiki page is a scratch pad for the team to capture notes/thoughts on the im
 
 As a ruleset modder, I'd like to be able to send custom data from Lua and Lua scripts to the client, and use them to customise the interface to make advanced ruleset changes more intuitive for the user. -Hawk
 > I'd like to avoid arbitrary code execution on the client, even if in a sandbox. However attaching custom properties to objects can be considered. -louis94
->> I guess it need not require active code so long as there are extensive customisation options that we can configure for the interface, such as template strings for any text, adding custom sections or tabs to screens with some kind of markup, adding extra columns to tables etc, then any data sent over the network can be used in those.
+>> I guess it need not require active code so long as there are extensive customisation options that we can configure for the interface, such as template strings for any text, adding custom sections or tabs to screens with some kind of markup, adding extra columns to tables etc, then any data sent over the network can be used in those. -Hawk
 
 For example, we might want to add a new stat to units, like how much water they have on them. The client-side script could then use that custom data attached to a unit to display a bar on the unit sprite for how much water they have left, and display a warning red line when a go-to would put them in danger of running out of water in a desert or salt-water ocean like we have for fuel and HP loss. -Hawk
 
