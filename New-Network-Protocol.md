@@ -1,5 +1,20 @@
 This wiki page is a scratch pad for the team to capture notes/thoughts on the implementation of a new network protocol.
 
+## Sending Lua around
+
 As a ruleset modder, I'd like to be able to send custom data from Lua and Lua scripts to the client, and use them to customise the interface to make advanced ruleset changes more intuitive for the user. -Hawk
+> I'd like to avoid arbitrary code execution on the client, even if in a sandbox. However attaching custom properties to objects can be considered. -louis94
 
 For example, we might want to add a new stat to units, like how much water they have on them. The client-side script could then use that custom data attached to a unit to display a bar on the unit sprite for how much water they have left, and display a warning red line when a go-to would put them in danger of running out of water in a desert or salt-water ocean like we have for fuel and HP loss. -Hawk
+
+## Overall protocol structure
+
+Packets as they are are highly specialized. This means we need to implement the update operation separately for each object type. I think the protocol's job should be to synchronize objects from the server to the client and send change requests the other way around. This means the engine would store a list of objects with automatic sync and notification signals for changes. -louis94
+
+## WebSocket
+
+Using raw sockets means we need to implement many things ourselves. WebSocket would take care of some of the annoying bits for us (encryption, compression, message segmentation). It also offers multiplexing multiple games over a single port and would pave the way for browsers to connect. -louis94
+
+## Sending tilesets
+
+A recurring problem faced by ruleset designers is the need for graphics to be present on the client side. Servers could serve resources over HTTP and signal that to the client. -louis94
