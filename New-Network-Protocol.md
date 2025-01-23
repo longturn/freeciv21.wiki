@@ -19,3 +19,7 @@ Using raw sockets means we need to implement many things ourselves. WebSocket wo
 ## Sending tilesets
 
 A recurring problem faced by ruleset designers is the need for graphics to be present on the client side. Servers could serve resources over HTTP and signal that to the client. -louis94
+
+## Bridging servers
+
+Multiple maps could be implemented by bridging servers together with a server-server protocol, allowing scripts to exchange data between them such as when a unit moves between maps, or to keep nation data synchronised. The primary server in a cluster could act as a relay for clients so that multiple maps could be integrated into the client, rather than having to switch between servers manually or open several simultaneously. -Hawk
