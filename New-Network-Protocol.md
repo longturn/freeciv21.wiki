@@ -12,6 +12,8 @@ For example, we might want to add a new stat to units, like how much water they 
 
 Packets as they are are highly specialized. This means we need to implement the update operation separately for each object type. I think the protocol's job should be to synchronize objects from the server to the client and send change requests the other way around. This means the engine would store a list of objects with automatic sync and notification signals for changes. -louis94
 
+It'd be really useful to lift the arbitrary restrictions on number of custom action enablers, unit type and class flags etc. It would make it a lot more flexible for creating custom rulesets.  -Hawk
+
 ## WebSocket
 
 Using raw sockets means we need to implement many things ourselves. WebSocket would take care of some of the annoying bits for us (encryption, compression, message segmentation). It also offers multiplexing multiple games over a single port and would pave the way for browsers to connect. -louis94
