@@ -238,6 +238,7 @@ Panel showing the overall game attributes:
 * Lock to current ruleset check box
 * Edit Scenario button -- opens a frame to the right
   * Check box to change the flag for is Scenario
+  * Text box to update the scenario name
   * Text box to add a list of names for authors
   * Text box to add a description
   * Ok to apply or cancel
@@ -246,4 +247,3 @@ Panel showing the overall game attributes:
   * OK to apply or Cancel
 
 **Note**: Nation Start Positions is read only based on if there are any or not.
-
