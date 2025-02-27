@@ -1,4 +1,6 @@
-# Intro
+This page is about writing a map editor.
+
+# From Gtk
 
 Legacy Freeciv has a scenario/game map editor available in the GTK client (the v3.22 one is most feature rich). There is an [open issue](https://github.com/longturn/freeciv21/issues/580) to port this feature over to Freeciv21. This wiki page is a scratch pad that the team can use to iterate on design ideas and principles so we can break the work into sub-issues and eventually PRs.
 
@@ -247,3 +249,35 @@ Panel showing the overall game attributes:
   * OK to apply or Cancel
 
 **Note**: Nation Start Positions is read only based on if there are any or not.
+
+# New design
+
+Tiles on a map are a lot like the pixels of an image. Therefore we could use inspiration from image editors. This is to some extent what Gtk does in a half-assed way.
+
+When entering the editor, all interaction with the map should be replaced by the editor mode. Scrolling should stay the same.
+
+I see a series of tools that would have different effect on the map:
+* A query tool to query tile features
+* A selection tool to select tiles to operate on
+* Terrain, extra, unit, ... painting tools (and erasers)
+* Vision/fog of war painting
+* ...
+
+UI wise, we could have a panel with a set of buttons to choose the tool (and shortcuts), with tool detailed properties shown in a vertical panel underneath. Very much like Gimp does it. We could also go Krita/Inkscape and separate the toolbar from the properties, but I don't see a clear advantage to doing this.
+
+Detailed properties are IMO an extended goal for the first version.
+
+## PR's
+
+This is how I'd try to work on this.
+
+1. [ ] Toggle editor mode on and off with a shortcut. Notifies the server. Map interaction is turned off in editor mode.
+2. [ ] Hide annoying panels in edit mode.
+3. [ ] Add a boring panel spanning the whole height on the left of the screen, showing tile coordinates when you click on the map (similar to the citydlg).
+4. [ ] Add setting map labels to the edit panel. Just a single text box, clearing it removes the label.
+5. [ ] Add buttons at the top of the panel to toggle between info mode and terrain paint mode. Use a QStackedWidget to switch the contents of the bottom part.
+6. [ ] In terrain paint mode, show the list of terrains in the bottom part.
+7. [ ] Implement painting terrain on the map.
+8. [ ] Repeat for tile extras.
+
+At this stage we already have a fairly complete map editor! I would consider this a success. Of course it's not a full scenario editor yet.
