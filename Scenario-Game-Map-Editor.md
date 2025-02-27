@@ -281,3 +281,7 @@ This is how I'd try to work on this.
 8. [ ] Repeat for tile extras.
 
 At this stage we already have a fairly complete map editor! I would consider this a success. Of course it's not a full scenario editor yet.
+
+Here is a mock up of what a side bar that emulates the toolbox in Gimp would look for us. On the left at the top is the nation selector to set the focus on the map. Below is a set of tools as described above. Below the tools is a common property editor section that will change depending on what tool is selected and what being done on the map. The List Selector to to the right would expand/collapse as needed when a tool or property needs you to pick from a list of things (tiles, cities, nations, improvements, etc)
+
+![image](https://github.com/user-attachments/assets/e1391f2d-46cc-4068-9e9e-05ce3c385688)
