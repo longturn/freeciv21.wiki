@@ -287,3 +287,6 @@ At this stage we already have a fairly complete map editor! I would consider thi
 Here is a mock up of what a side bar that emulates the toolbox in Gimp would look for us. On the left at the top is the nation selector to set the focus on the map. Below is a set of tools as described above. Below the tools is a common property editor section that will change depending on what tool is selected and what being done on the map. The List Selector to to the right would expand/collapse as needed when a tool or property needs you to pick from a list of things (tiles, cities, nations, improvements, etc)
 
 ![image](https://github.com/user-attachments/assets/e1391f2d-46cc-4068-9e9e-05ce3c385688)
+
+![image](https://github.com/user-attachments/assets/4bb75906-ccea-485c-bfc0-172f304515df)
+https://design.penpot.app/#/view?file-id=691a0b25-fa20-8057-8005-cd7efabda358&page-id=691a0b25-fa20-8057-8005-cd7efabda359&section=interactions&index=0&share-id=691a0b25-fa20-8057-8005-cda2c3368edf
