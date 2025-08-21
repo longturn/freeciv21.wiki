@@ -1,1 +1,0 @@
-This page has moved to the documentation project -- https://longturn.readthedocs.io/en/latest/Contributing/msys2.html
