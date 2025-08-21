@@ -1,1 +1,0 @@
-This page has moved to the documentation project -- https://longturn.readthedocs.io/en/latest/Modding/Rulesets/nations.html
